@@ -12,7 +12,6 @@
 - 💻 Focused on building reliable web applications with **JavaScript**, **PHP**, and modern web technologies.
 - 🌱 Continuously learning and refining my craft—one commit at a time.
 - 🤝 Open to collaborating on interesting web projects and open-source ideas.
-- 
 ---
 
 <p align="left">
